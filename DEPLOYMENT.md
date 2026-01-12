@@ -14,8 +14,8 @@
 ### 2. 部署步骤
 ```bash
 # 克隆项目（或上传代码到服务器）
-git clone <repository-url>
-cd 大数据Qo
+git clone https://github.com/HotDogcAa/bilibili-anime-analysis.git
+cd bilibili-anime-analysis
 
 # 运行部署脚本
 chmod +x deploy.sh
@@ -34,7 +34,7 @@ chmod +x deploy.sh
 ### 2. 部署步骤
 ```bash
 # 进入项目目录
-cd 大数据Qo
+cd bilibili-anime-analysis
 
 # 构建并启动服务
 docker-compose up -d
