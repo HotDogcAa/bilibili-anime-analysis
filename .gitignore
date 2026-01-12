@@ -1,0 +1,79 @@
+# Python环境
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Processed data (保留原始数据，但忽略处理过程中的临时文件)
+analysis_results/*.tmp
+raw_data/*.tmp
+
+# Local config
+config.local
+
+# Database
+*.db
+*.db-journal
+
+# Runtime
+pid/
+*.pid
+*.seed
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.hypothesis/
+
+# Deployment artifacts
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Environment specific
+.env
+.env.local
+.env.dev
+.env.prod
+
+# System files
+.DS_Store
+desktop.ini

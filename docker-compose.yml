@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  bilibili-anime-dashboard:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./raw_data:/app/raw_data
+      - ./analysis_results:/app/analysis_results
+    restart: unless-stopped
+    container_name: bilibili-anime-dashboard
